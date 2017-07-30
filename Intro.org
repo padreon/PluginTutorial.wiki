@@ -40,7 +40,6 @@ permissions:
 
 ** Membuat Main.php
 #+BEGIN_EXAMPLE
-Contoh Main.php ketika seorang masuk dalam server dan akan di broadcast ketika dia masuk dalam server
 <?php
 
 namespace Padreon 
