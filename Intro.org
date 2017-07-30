@@ -1,0 +1,14 @@
+* * Tutorial Pocketmine Plugin (Indonesia)
+Disini saya akan mengajarkan tentang dasar-dasar pembuatan plugin [[https://pmmp.io][PocketMine-MP]]
+
+Pertama yang harus disiapkan adalah sebuah software untuk menulis code, saya biasanya memakai [[https://notepad-plus-plus.org/download/v7.4.2.html][Notepad++]]
+
+Struktur dalam plugin Pocketmine
+
+|Nama Plugin||||
+||plugin.yml|||
+||src|||
+|||Padreon||
+||||Main.php|
+||resource|||
+|||config.yml||
