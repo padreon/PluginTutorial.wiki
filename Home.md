@@ -1,4 +1,2 @@
-`    <?php
-$test = 123;
-echo $test
-<?    `
+`<?php`
+`$test = test;`
