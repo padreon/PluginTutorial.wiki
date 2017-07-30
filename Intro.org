@@ -40,7 +40,10 @@ permissions:
 
 ** Membuat Main.php
 #+BEGIN_EXAMPLE
-Namespace Padreon 
+Contoh Main.php ketika seorang masuk dalam server dan akan di broadcast ketika dia masuk dalam server
+<?php
+
+namespace Padreon 
 
 use pocketmine\plugin\PluginBase;
 use pocketmine\event\player\PlayerJoinEvent;
@@ -62,10 +65,22 @@ public function onLoad(){
           public function onDisable(){
                     $this->getLogger()->info("Plugin Disabled");
           }
-public function onJoin(PlayerJoinEvent $event){
+          public function onJoin(PlayerJoinEvent $event){
   		 $player = $event->getPlayer();
    		$name = $player->getName();
-   		$this->getServer()->broadcastMessage(TextFormat::GREEN."$name Joined The server adreon");
+   		$this->getServer()->broadcastMessage(TextFormat::GREEN."$name Joined The server Adreon Network");
+
+     public function onCommand(CommandSender $sender, Command $cmd, $label, array $args){
+          if($cmd->getName() == "test"){ #Nama command nya /test
+               $sender->sendMessage("Saya menggunakan command /test"); # dan akan mengirim pesan Saya menggunakan command /test 
+          }
+          return true;
+     if($cmd->getName() == "test1"){
+     $sender->getInventory()->addItem(Item::get(1,0,2)); //1 = adalah id block dari stone
+     $sender->sendMessage(TextFormat::BOLD."Kamu mendapatkan stone");
+}
+return true;
+
 	}
 }
 #+END_EXAMPLE
