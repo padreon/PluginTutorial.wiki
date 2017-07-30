@@ -12,3 +12,30 @@ Struktur dalam plugin Pocketmine
 ||||Main.php|
 ||resource|||
 |||config.yml||
+
+** Membuat Plugin.yml
+#+BEGIN_EXAMPLE
+name: NamaPlugin
+author: Padreon 
+api: [3.0.0, 3.0.0-alpha6]
+version: 1.0
+main: Padreon/Main.php
+
+#Untuk plugin yg memakai command
+command:
+	cmdname:
+		description: Deskripsi
+		usage: /cmdname
+	cmd2name:
+		description: Deskripsi
+		usage: /cmd2name
+permissions:
+	cmdname.command:
+		default: true
+                       #bisa true/op
+	cmd2name.command:
+		default: true
+
+#+END_EXAMPLE
+
+** Membuat Main.php
