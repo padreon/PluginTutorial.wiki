@@ -23,12 +23,12 @@ main: Padreon/Main.php
 
 #Untuk plugin yg memakai command
 command:
-	cmdname:
+	test:
 		description: Deskripsi
-		usage: /cmdname
-	cmd2name:
+		usage: /test
+	test1:
 		description: Deskripsi
-		usage: /cmd2name
+		usage: /test1
 permissions:
 	cmdname.command:
 		default: true
