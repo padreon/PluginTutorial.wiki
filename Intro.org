@@ -19,7 +19,7 @@ name: NamaPlugin
 author: Padreon 
 api: [3.0.0, 3.0.0-alpha6]
 version: 1.0
-main: Padreon/Main.php
+main: Padreon/Main
 
 #Untuk plugin yg memakai command
 command:
