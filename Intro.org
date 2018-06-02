@@ -17,7 +17,7 @@ Struktur dalam plugin Pocketmine
 #+BEGIN_EXAMPLE
 name: NamaPlugin
 author: Padreon 
-api: [3.0.0, 3.0.0-alpha6]
+api: [3.0.0-alpha12]
 version: 1.0
 main: Padreon/Main
 
