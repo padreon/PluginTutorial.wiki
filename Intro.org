@@ -69,7 +69,7 @@ public function onLoad(){
    		$name = $player->getName();
    		$this->getServer()->broadcastMessage(TextFormat::GREEN."$name Joined The server Adreon Network");
 
-     public function onCommand(CommandSender $sender, Command $cmd, $label, array $args){
+     public function onCommand(CommandSender $sender, Command $cmd, string $label, array $args) : bool {
           if($cmd->getName() == "test"){ #Nama command nya /test
                $sender->sendMessage("Saya menggunakan command /test"); # dan akan mengirim pesan Saya menggunakan command /test 
           }
